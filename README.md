@@ -17,7 +17,7 @@ The data is not stored in this repo (too large). It is downloaded in the noteboo
 
 ## Progress
 - [x] Repository setup
-- [ ] Data cleaning and EDA
+- [x] Data cleaning and EDA
 - [ ] Preprocessing
 - [ ] Baseline (Random Forest)
 - [ ] MLP
